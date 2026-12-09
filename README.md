@@ -8,6 +8,10 @@ An end-to-end data preprocessing, exploratory data analysis (EDA), feature engin
 
 ---
 
+## Read the analysis
+
+Start with the [group report](Group_04_Section_O.pdf) for the charts and interpretation. Then compare the [input dataset](final_heart_disease.csv) with the [R analysis](Group_04_Section_O.r) to trace how the target classes were grouped and balanced.
+
 ## Repository Structure
 
 | File | Description |
